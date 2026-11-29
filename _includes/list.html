@@ -5,6 +5,13 @@
   | data_filter: include.filter
 %}
 
+{% comment %}
+  optional newest=true: sort newest first, even when all items fall in one year
+{% endcomment %}
+{% if include.newest %}
+  {% assign data = data | sort: "date" | reverse %}
+{% endif %}
+
 {% assign years = data
   | group_by_exp: "d", "d.date | date: '%Y'"
   | sort: "name"

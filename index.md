@@ -20,7 +20,7 @@ layout: default
 
 ## News
 
-{% include list.html data="news" component="post-excerpt" filter="featured == true" %}
+{% include list.html data="news" component="post-excerpt" filter="featured == true" newest=true %}
 
 {%
   include button.html
