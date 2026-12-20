@@ -1,6 +1,6 @@
 ---
 name: Davide Baldelli
-image: images/team/davide-baldelli.webp
+image: images/team/davide-baldelli.jpg
 role: phd
 year: "January 2025 - "
 affiliation: Polytechnique Montreal and Mila
@@ -14,5 +14,5 @@ links:
   google-scholar: PTOykNQAAAAJ&hl=it
 ---
 
-Davide Baldelli is a PhD student in Computer Engineering at Polytechnique Montreal and Mila, supervised by Pr. Sarath Chandar and Pr. Amal Zouaq. His current research focuses on AI safety, faithfulness, and introspection capabilities in large language models. Before starting his PhD, he completed an MSc in Artificial Intelligence at the University of Bologna and worked as a machine learning engineer on applied NLP and multimodal ML projects.
+Davide Baldelli is a PhD student in Computer Engineering at Polytechnique Montreal and Mila, supervised by Pr. Sarath Chandar and Pr. Amal Zouaq. His research is on AI safety for large language models, including probabilistic calibration (ICLR 2027) and private working memory for language agents (CoLLAs 2026, oral). Since June 2026 he has been a MATS Research Fellow, mentored by Mirko Bronzi and Damiano Fornasiere (LawZero), studying introspection and white-box monitoring in language models. He holds a BSc in Mathematics from the University of Florence and an MSc in Artificial Intelligence from the University of Bologna, and before the PhD he was a research intern at the National Institute of Informatics in Tokyo and a machine learning engineer at Loop AI Labs.
 

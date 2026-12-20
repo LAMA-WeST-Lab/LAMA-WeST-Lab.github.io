@@ -102,11 +102,15 @@
   - Maryam Hashemzadeh
   - Amal Zouaq
   - Sarath Chandar
-  publisher: arXiv
+  publisher: International Conference on Learning Representations (ICLR 2027)
   date: '2026-05-12'
   link: https://arxiv.org/abs/2605.11845
-  type: preprint
+  type: paper
   image: images/papers/probabilistic_calibration.png
+  buttons:
+  - type: source
+    text: Code
+    link: https://github.com/chandar-lab/calibration-finetuning
   tags:
   - language models
   - calibration
@@ -121,11 +125,15 @@
   - Ali Parviz
   - Amal Zouaq
   - Sarath Chandar
-  publisher: arXiv
+  publisher: Conference on Lifelong Learning Agents (CoLLAs 2026), Oral
   date: '2026-01-01'
   link: https://arxiv.org/abs/2601.06973
-  type: preprint
+  type: paper
   image: images/papers/hangman_main.jpg
+  buttons:
+  - type: source
+    text: Code
+    link: https://github.com/chandar-lab/Hangman
   tags:
   - language models
   - agents
