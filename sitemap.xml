@@ -593,10 +593,6 @@
 <lastmod>2026-10-08T14:57:03-04:00</lastmod>
 </url>
 <url>
-<loc>https://labowest.ca/research/</loc>
-<lastmod>2026-10-05T11:45:55-04:00</lastmod>
-</url>
-<url>
 <loc>https://labowest.ca/seminars/</loc>
 <lastmod>2026-11-18T23:18:20-05:00</lastmod>
 </url>
@@ -607,6 +603,10 @@
 <url>
 <loc>https://labowest.ca/news/</loc>
 <lastmod>2026-03-30T17:20:49-04:00</lastmod>
+</url>
+<url>
+<loc>https://labowest.ca/research/</loc>
+<lastmod>2026-10-05T11:45:55-04:00</lastmod>
 </url>
 <url>
 <loc>https://labowest.ca/join/</loc>
